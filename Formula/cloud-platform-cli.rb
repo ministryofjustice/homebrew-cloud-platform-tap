@@ -5,15 +5,15 @@
 class CloudPlatformCli < Formula
   desc "Multi-purpose CLI for Ministry of Justice Cloud Platform."
   homepage "https://user-guide.cloud-platform.service.justice.gov.uk/#cloud-platform-user-guide"
-  version "1.52.1"
+  version "1.53.0"
   license "MIT"
 
   depends_on "go"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.52.1/cloud-platform-cli_1.52.1_darwin_amd64.tar.gz"
-      sha256 "d02074198f44d13c6a36bb7748cb68844bcc2f47e89b71c1232626bec2b2749a"
+      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.53.0/cloud-platform-cli_1.53.0_darwin_amd64.tar.gz"
+      sha256 "60e9b2c0dce6aef92122d539ee954bf5538f127e5bc3dc64c980a72595b1e453"
 
       define_method(:install) do
         bin.install "cloud-platform"
@@ -23,8 +23,8 @@ class CloudPlatformCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.52.1/cloud-platform-cli_1.52.1_darwin_arm64.tar.gz"
-      sha256 "256c9c4fa88a9e7f51237cb5e2b53d31bdb9df3c5f56dc2d86c67c61d70bbb34"
+      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.53.0/cloud-platform-cli_1.53.0_darwin_arm64.tar.gz"
+      sha256 "8ecedd62ee797fad791beca0e34ea45e0d3d3d46786c93af81d326177c1d1670"
 
       define_method(:install) do
         bin.install "cloud-platform"
@@ -37,8 +37,8 @@ class CloudPlatformCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.52.1/cloud-platform-cli_1.52.1_linux_amd64.tar.gz"
-      sha256 "a888bcba4c09c04abb1fa709541c7ffee26ebd83d03830b899dda168a76542b9"
+      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.53.0/cloud-platform-cli_1.53.0_linux_amd64.tar.gz"
+      sha256 "f05c5c24711cc8d9c5e535dc02f6f255e9cd8742b005764ef0ca6bc6b87f221d"
       define_method(:install) do
         bin.install "cloud-platform"
         bash_completion.install "completions/cloud-platform.bash" => "cloud-platform"
@@ -47,8 +47,8 @@ class CloudPlatformCli < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.52.1/cloud-platform-cli_1.52.1_linux_armv6.tar.gz"
-      sha256 "748274bef389e6b7ad32bd660627bbb77ee197babf2c2c856118c5d24a27d179"
+      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.53.0/cloud-platform-cli_1.53.0_linux_armv6.tar.gz"
+      sha256 "c80344187f0609a92a16e6014bd83891ad64bad719bc4cd5c935ad8d10eb4237"
       define_method(:install) do
         bin.install "cloud-platform"
         bash_completion.install "completions/cloud-platform.bash" => "cloud-platform"
@@ -57,8 +57,8 @@ class CloudPlatformCli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.52.1/cloud-platform-cli_1.52.1_linux_arm64.tar.gz"
-      sha256 "d4e7bdebd8711bbd033fd849e223531613e5a34de027669073acce5f9a4f297e"
+      url "https://github.com/ministryofjustice/cloud-platform-cli/releases/download/1.53.0/cloud-platform-cli_1.53.0_linux_arm64.tar.gz"
+      sha256 "00e813fc10cf07023d5b13e0a73341afb2d01f299cfbac6dead6a2d5c315a103"
       define_method(:install) do
         bin.install "cloud-platform"
         bash_completion.install "completions/cloud-platform.bash" => "cloud-platform"
